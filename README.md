@@ -1,5 +1,11 @@
 # TCP1P CTF Blockchain Infra
 
+> [!IMPORTANT]
+> **Use [Chainpit](https://github.com/TCP1P/chainpit) for new blockchain CTF challenges.**
+> This repository is archived. The instructions below apply to v1.
+>
+> [Get started with Chainpit](https://github.com/TCP1P/chainpit#quick-start) · [Migrate an existing challenge](https://github.com/TCP1P/chainpit/blob/main/docs/migration.md)
+
 This repository builds upon the original [paradigmxyz](https://github.com/paradigmxyz/paradigm-ctf-infrastructure/tree/master) infrastructure, adding a slick web interface and extra challenge setups. Think of it as your playground for exploring blockchain vulnerabilities in true CTF style.
 
 ## Docker Setup
